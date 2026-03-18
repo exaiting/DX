@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>금융 AI & 업무자동화 - 적용 기술 및 사례</title>
+  <meta name="description" content="금융기관의 업무자동화 및 AI Agent 적용 가능 기술과 실제 적용 사례를 소개합니다.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Update Notification -->
+  <div id="update-notification">콘텐츠가 업데이트되었습니다</div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <h1>금융기관 <span>AI & 업무자동화</span></h1>
+      <p class="header-subtitle">금융 산업에 적용 가능한 AI 기술과 실제 적용 사례를 한눈에 확인하세요. 1시간마다 최신 정보로 자동 업데이트됩니다.</p>
+      <div class="update-bar">
+        <span class="live-dot"></span>
+        <span>실시간 업데이트</span>
+        <span class="separator"></span>
+        <span>마지막 업데이트: <strong id="last-updated">로딩 중...</strong></span>
+        <span class="separator"></span>
+        <span>다음 업데이트: <strong id="countdown">--:--</strong></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation -->
+  <nav class="nav-sticky">
+    <div class="nav-inner">
+      <a href="#stats" class="nav-link active">주요 지표</a>
+      <a href="#technologies" class="nav-link">적용 기술</a>
+      <a href="#cases" class="nav-link">적용 사례</a>
+      <a href="#trends" class="nav-link">트렌드</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Stats Section -->
+    <section id="stats" class="section visible">
+      <h2 class="section-title">주요 지표</h2>
+      <p class="section-desc">금융 AI 시장의 핵심 수치를 확인하세요</p>
+      <div id="stats-grid"></div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="section">
+      <h2 class="section-title">적용 가능 기술</h2>
+      <p class="section-desc">금융기관에서 활용할 수 있는 핵심 AI 및 자동화 기술</p>
+      <div id="tech-grid"></div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="section">
+      <h2 class="section-title">적용 사례</h2>
+      <p class="section-desc">국내 주요 금융기관의 AI 도입 사례</p>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">전체</button>
+        <button class="filter-btn" data-filter="여신/심사">여신/심사</button>
+        <button class="filter-btn" data-filter="자산관리">자산관리</button>
+        <button class="filter-btn" data-filter="보험/심사">보험/심사</button>
+        <button class="filter-btn" data-filter="투자/상담">투자/상담</button>
+        <button class="filter-btn" data-filter="리스크/보안">리스크/보안</button>
+        <button class="filter-btn" data-filter="백오피스">백오피스</button>
+      </div>
+      <div id="cases-grid"></div>
+    </section>
+
+    <!-- Trends Section -->
+    <section id="trends" class="section">
+      <h2 class="section-title">주요 트렌드</h2>
+      <p class="section-desc">금융 AI 분야에서 주목해야 할 트렌드</p>
+      <div id="trends-list"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>금융 AI & 업무자동화 정보 페이지 | 1시간 간격 자동 업데이트 | 데이터 기준: 2026년 3월</p>
+    <p style="margin-top: 8px;">본 페이지의 정보는 참고용이며, 실제 적용 시 각 기관의 환경에 맞는 검토가 필요합니다.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

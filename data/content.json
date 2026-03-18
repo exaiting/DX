@@ -1,0 +1,182 @@
+{
+  "lastUpdated": "2026-03-18T04:00:00Z",
+  "updateIntervalMs": 3600000,
+  "sections": {
+    "technologies": [
+      {
+        "id": "rpa",
+        "title": "RPA (Robotic Process Automation)",
+        "icon": "🤖",
+        "description": "반복적인 금융 업무를 소프트웨어 로봇이 자동으로 처리하는 기술",
+        "details": [
+          "계좌 개설/해지 프로세스 자동화",
+          "대출 심사 서류 검증 자동화",
+          "규제 보고서 자동 생성 및 제출",
+          "고객 데이터 입력 및 검증"
+        ],
+        "maturity": "성숙",
+        "adoptionRate": 78
+      },
+      {
+        "id": "nlp",
+        "title": "자연어 처리 (NLP/LLM)",
+        "icon": "💬",
+        "description": "대규모 언어 모델을 활용한 금융 문서 분석 및 고객 소통 자동화",
+        "details": [
+          "금융 상품 상담 챗봇 및 음성봇",
+          "계약서/약관 자동 분석 및 요약",
+          "금융 뉴스 센티먼트 분석",
+          "민원/VOC 자동 분류 및 응대"
+        ],
+        "maturity": "성장",
+        "adoptionRate": 65
+      },
+      {
+        "id": "ml-risk",
+        "title": "ML 기반 리스크 관리",
+        "icon": "📊",
+        "description": "머신러닝을 활용한 실시간 리스크 탐지 및 예측 모델",
+        "details": [
+          "이상 거래 탐지 (FDS)",
+          "신용 리스크 평가 모델",
+          "시장 리스크 실시간 모니터링",
+          "자금세탁방지 (AML) 패턴 분석"
+        ],
+        "maturity": "성숙",
+        "adoptionRate": 82
+      },
+      {
+        "id": "ai-agent",
+        "title": "AI Agent (자율형 에이전트)",
+        "icon": "🧠",
+        "description": "목표 기반으로 스스로 판단하고 행동하는 차세대 AI 시스템",
+        "details": [
+          "자산 포트폴리오 자동 리밸런싱",
+          "복합 금융 상품 추천 에이전트",
+          "규제 변경 자동 대응 에이전트",
+          "멀티 에이전트 협업 업무 처리"
+        ],
+        "maturity": "초기",
+        "adoptionRate": 28
+      },
+      {
+        "id": "ocr-idp",
+        "title": "지능형 문서 처리 (IDP)",
+        "icon": "📄",
+        "description": "OCR과 AI를 결합한 금융 문서 자동 인식 및 데이터 추출",
+        "details": [
+          "신분증/여권 자동 인식 (eKYC)",
+          "금융 계약서 핵심 조항 추출",
+          "영수증/세금계산서 자동 처리",
+          "보험 청구서 자동 심사"
+        ],
+        "maturity": "성장",
+        "adoptionRate": 58
+      },
+      {
+        "id": "genai",
+        "title": "생성형 AI (Generative AI)",
+        "icon": "✨",
+        "description": "콘텐츠 생성 및 시뮬레이션에 활용되는 생성형 AI 기술",
+        "details": [
+          "맞춤형 금융 리포트 자동 생성",
+          "마케팅 콘텐츠 자동 생성",
+          "시나리오 기반 스트레스 테스트",
+          "합성 데이터 기반 모델 학습"
+        ],
+        "maturity": "초기",
+        "adoptionRate": 35
+      }
+    ],
+    "cases": [
+      {
+        "id": "case-kb",
+        "company": "KB국민은행",
+        "title": "AI 기반 여신심사 자동화",
+        "category": "여신/심사",
+        "description": "AI 모델을 활용하여 개인 및 중소기업 대출 심사 프로세스를 자동화. 비정형 데이터(SNS, 뉴스 등)를 결합한 대안 신용평가 모델 도입.",
+        "results": ["심사 소요 시간 70% 단축", "부실대출 비율 15% 감소", "고객 만족도 25% 향상"],
+        "technologies": ["ML 신용평가", "NLP", "RPA"],
+        "year": 2025
+      },
+      {
+        "id": "case-shinhan",
+        "company": "신한은행",
+        "title": "AI 에이전트 기반 자산관리 서비스",
+        "category": "자산관리",
+        "description": "고객 투자 성향, 시장 상황, 규제 변화를 종합 분석하는 멀티 에이전트 시스템 구축. 자동 포트폴리오 리밸런싱 및 맞춤형 투자 리포트 생성.",
+        "results": ["고객 자산 수익률 평균 8% 향상", "자산관리 상담 효율 3배 증가", "MZ세대 고객 유입 40% 증가"],
+        "technologies": ["AI Agent", "생성형 AI", "ML"],
+        "year": 2025
+      },
+      {
+        "id": "case-samsung",
+        "company": "삼성생명",
+        "title": "보험금 청구 자동 심사 시스템",
+        "category": "보험/심사",
+        "description": "IDP 기술로 보험금 청구 서류를 자동 인식하고, AI가 보험 약관과 대조하여 지급 가능 여부를 자동 판단.",
+        "results": ["소액 보험금 당일 지급률 90% 달성", "심사 인력 재배치로 복합 심사 품질 향상", "보험 사기 탐지율 30% 향상"],
+        "technologies": ["IDP", "NLP", "ML 리스크"],
+        "year": 2025
+      },
+      {
+        "id": "case-toss",
+        "company": "토스증권",
+        "title": "AI 챗봇 기반 투자 상담 서비스",
+        "category": "투자/상담",
+        "description": "LLM 기반 대화형 투자 상담 서비스. 실시간 시장 데이터와 개인 포트폴리오 분석을 결합한 맞춤형 투자 인사이트 제공.",
+        "results": ["월 상담 건수 500만 건 처리", "고객 투자 의사결정 시간 60% 단축", "서비스 만족도 4.7/5.0"],
+        "technologies": ["NLP/LLM", "AI Agent", "실시간 데이터"],
+        "year": 2026
+      },
+      {
+        "id": "case-kakao",
+        "company": "카카오뱅크",
+        "title": "이상거래 탐지 AI 고도화",
+        "category": "리스크/보안",
+        "description": "딥러닝 기반 이상거래 탐지 시스템(FDS) 고도화. 고객 행동 패턴을 학습하여 실시간으로 금융 사기를 탐지하고 차단.",
+        "results": ["금융 사기 탐지율 95% 달성", "오탐률(False Positive) 40% 감소", "실시간 차단 응답 시간 0.3초 이내"],
+        "technologies": ["딥러닝", "실시간 스트리밍", "ML 리스크"],
+        "year": 2025
+      },
+      {
+        "id": "case-nh",
+        "company": "NH농협은행",
+        "title": "RPA 기반 백오피스 업무 자동화",
+        "category": "백오피스",
+        "description": "500개 이상의 반복 업무를 RPA로 자동화. 규제 보고, 데이터 마이그레이션, 고객 통지 업무 등을 소프트웨어 로봇이 24시간 처리.",
+        "results": ["연간 업무 처리 시간 120만 시간 절감", "업무 오류율 99.5% 감소", "직원 업무 만족도 35% 향상"],
+        "technologies": ["RPA", "IDP", "워크플로우 자동화"],
+        "year": 2024
+      }
+    ],
+    "trends": [
+      {
+        "title": "멀티 에이전트 시스템",
+        "description": "여러 AI 에이전트가 협업하여 복잡한 금융 프로세스를 처리하는 아키텍처가 주목받고 있습니다.",
+        "impact": "높음"
+      },
+      {
+        "title": "규제 기술 (RegTech) AI",
+        "description": "금융 규제 준수를 AI가 자동으로 모니터링하고 보고하는 기술이 급성장하고 있습니다.",
+        "impact": "높음"
+      },
+      {
+        "title": "초개인화 금융 서비스",
+        "description": "AI가 개인의 금융 행동 패턴을 분석하여 1:1 맞춤형 금융 상품과 서비스를 제공합니다.",
+        "impact": "중간"
+      },
+      {
+        "title": "Explainable AI (XAI)",
+        "description": "금융 AI 의사결정의 투명성과 설명 가능성을 확보하여 규제 요건을 충족합니다.",
+        "impact": "높음"
+      }
+    ],
+    "stats": {
+      "globalMarketSize": "2026년 금융 AI 시장 규모: $268B",
+      "koreanAdoption": "국내 금융기관 AI 도입률: 67%",
+      "costReduction": "AI 도입 평균 비용 절감: 32%",
+      "agentGrowth": "AI Agent 시장 연간 성장률: 45%"
+    }
+  }
+}
