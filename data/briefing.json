@@ -1,0 +1,361 @@
+{
+  "briefingDate": "2026-03-19",
+  "generatedAt": "2026-03-19T08:30:00+09:00",
+  "employee": {
+    "name": "김도현",
+    "department": "디지털혁신부",
+    "position": "과장"
+  },
+  "yesterday": {
+    "date": "2026-03-18",
+    "summary": "AI Agent 파일럿 프로젝트 2차 테스트 완료 및 RPA 고도화 관련 협의가 진행되었습니다. 보안팀 검토 요청 건이 접수되었으며, 경영진 보고 자료 초안이 공유되었습니다.",
+    "chatRooms": [
+      {
+        "id": "room-001",
+        "name": "AI Agent 파일럿 TF",
+        "type": "project",
+        "participants": 8,
+        "messageCount": 47,
+        "lastActive": "2026-03-18T18:42:00+09:00",
+        "highlights": [
+          {
+            "time": "10:15",
+            "author": "박서준 (개발팀)",
+            "content": "2차 통합 테스트 결과 리포트 공유드립니다. 전체 성공률 94.2% 달성했습니다.",
+            "type": "report",
+            "hasAttachment": true
+          },
+          {
+            "time": "11:30",
+            "author": "이지은 (QA팀)",
+            "content": "엣지 케이스 3건 발견 — 대출 심사 시나리오에서 타임아웃 이슈 확인됨. 상세 내용 별도 공유 예정.",
+            "type": "issue"
+          },
+          {
+            "time": "14:20",
+            "author": "최영호 (팀장)",
+            "content": "테스트 결과 리뷰 회의 내일(3/19) 오전 10시로 잡겠습니다. 전원 참석 부탁드립니다.",
+            "type": "decision"
+          },
+          {
+            "time": "17:05",
+            "author": "박서준 (개발팀)",
+            "content": "타임아웃 이슈 원인 파악 완료. API 게이트웨이 설정 문제로 확인, 수정 패치 준비 중입니다.",
+            "type": "update"
+          }
+        ],
+        "priority": "high"
+      },
+      {
+        "id": "room-002",
+        "name": "RPA 고도화 프로젝트",
+        "type": "project",
+        "participants": 6,
+        "messageCount": 23,
+        "lastActive": "2026-03-18T17:15:00+09:00",
+        "highlights": [
+          {
+            "time": "09:30",
+            "author": "한미영 (업무혁신팀)",
+            "content": "여신심사 자동화 3단계 프로세스 설계 완료. 검토 요청드립니다.",
+            "type": "request",
+            "hasAttachment": true
+          },
+          {
+            "time": "13:45",
+            "author": "정태윤 (IT인프라팀)",
+            "content": "스테이징 환경 배포 완료. UAT 일정은 3/24~3/28로 제안드립니다.",
+            "type": "update"
+          },
+          {
+            "time": "16:50",
+            "author": "김도현 (디지털혁신부)",
+            "content": "프로세스 설계안 검토했습니다. 예외처리 로직 보완 필요한 부분 코멘트 남겼습니다.",
+            "type": "review"
+          }
+        ],
+        "priority": "medium"
+      },
+      {
+        "id": "room-003",
+        "name": "디지털혁신부 전체",
+        "type": "department",
+        "participants": 15,
+        "messageCount": 31,
+        "lastActive": "2026-03-18T18:00:00+09:00",
+        "highlights": [
+          {
+            "time": "09:00",
+            "author": "윤부장 (부서장)",
+            "content": "금주 금요일(3/20) 1분기 성과 리뷰 미팅 예정입니다. 각 프로젝트별 진행 현황 자료 준비 부탁드립니다.",
+            "type": "announcement"
+          },
+          {
+            "time": "15:30",
+            "author": "송하은 (기획팀)",
+            "content": "경영진 보고 자료 초안 공유드립니다. 피드백 부탁드립니다.",
+            "type": "report",
+            "hasAttachment": true
+          }
+        ],
+        "priority": "medium"
+      },
+      {
+        "id": "room-004",
+        "name": "보안검토 요청",
+        "type": "cross-team",
+        "participants": 4,
+        "messageCount": 12,
+        "lastActive": "2026-03-18T16:30:00+09:00",
+        "highlights": [
+          {
+            "time": "11:00",
+            "author": "김보안 (정보보안팀)",
+            "content": "AI Agent 외부 API 연동 건 보안 검토 접수했습니다. 예상 완료일은 3/21입니다.",
+            "type": "update"
+          },
+          {
+            "time": "16:20",
+            "author": "김보안 (정보보안팀)",
+            "content": "1차 검토 결과: 데이터 암호화 방식 변경 필요. 상세 내용 메일로 발송 예정.",
+            "type": "issue"
+          }
+        ],
+        "priority": "high"
+      }
+    ],
+    "meetings": [
+      {
+        "id": "meet-001",
+        "title": "AI Agent 파일럿 주간 회의",
+        "time": "10:00 ~ 11:00",
+        "location": "화상회의 (Teams)",
+        "participants": ["최영호", "김도현", "박서준", "이지은", "한미영"],
+        "summary": "2차 통합 테스트 결과 공유 및 3차 테스트 일정 협의. 엣지 케이스 대응 방안 논의.",
+        "decisions": [
+          "3차 테스트는 3/24 시작으로 확정",
+          "타임아웃 이슈 패치 후 재테스트 우선 진행",
+          "보안팀 검토 완료 후 외부 API 연동 테스트 추가"
+        ],
+        "actionItems": [
+          {
+            "assignee": "박서준",
+            "task": "타임아웃 이슈 패치 및 재테스트",
+            "deadline": "2026-03-20"
+          },
+          {
+            "assignee": "김도현",
+            "task": "3차 테스트 시나리오 작성 및 공유",
+            "deadline": "2026-03-21"
+          },
+          {
+            "assignee": "이지은",
+            "task": "엣지 케이스 상세 분석 보고서 작성",
+            "deadline": "2026-03-20"
+          }
+        ]
+      },
+      {
+        "id": "meet-002",
+        "title": "RPA 고도화 진척 리뷰",
+        "time": "14:00 ~ 14:30",
+        "location": "3층 회의실 B",
+        "participants": ["김도현", "한미영", "정태윤"],
+        "summary": "여신심사 자동화 3단계 프로세스 설계 리뷰. UAT 일정 및 범위 확정.",
+        "decisions": [
+          "UAT 일정: 3/24~3/28 확정",
+          "예외처리 로직 보완 후 최종 설계안 확정"
+        ],
+        "actionItems": [
+          {
+            "assignee": "한미영",
+            "task": "예외처리 로직 보완 및 최종 설계안 업데이트",
+            "deadline": "2026-03-20"
+          },
+          {
+            "assignee": "정태윤",
+            "task": "UAT 환경 세팅 및 테스트 데이터 준비",
+            "deadline": "2026-03-23"
+          }
+        ]
+      }
+    ],
+    "directMessages": [
+      {
+        "id": "dm-001",
+        "from": "최영호 (팀장)",
+        "time": "17:30",
+        "content": "경영진 보고서에 AI Agent ROI 분석 자료 추가 부탁드립니다. 금요일 미팅 전까지 필요합니다.",
+        "priority": "high",
+        "responded": true
+      },
+      {
+        "id": "dm-002",
+        "from": "송하은 (기획팀)",
+        "time": "16:00",
+        "content": "보고 자료 중 기술 스택 페이지 검토 부탁드려요. 기술적 정확성 확인이 필요합니다.",
+        "priority": "medium",
+        "responded": false
+      },
+      {
+        "id": "dm-003",
+        "from": "박서준 (개발팀)",
+        "time": "18:15",
+        "content": "API 게이트웨이 타임아웃 설정값 관련 문의드립니다. 기존 설정 문서 위치를 알 수 있을까요?",
+        "priority": "low",
+        "responded": true
+      }
+    ],
+    "notifications": [
+      {
+        "id": "noti-001",
+        "type": "approval",
+        "title": "결재 완료: AI Agent 3차 테스트 예산 집행 건",
+        "time": "11:45",
+        "status": "completed"
+      },
+      {
+        "id": "noti-002",
+        "type": "system",
+        "title": "RPA 스테이징 서버 배포 완료 알림",
+        "time": "13:50",
+        "status": "info"
+      },
+      {
+        "id": "noti-003",
+        "type": "mention",
+        "title": "경영진 보고 자료 문서에서 @김도현 멘션됨",
+        "time": "15:35",
+        "status": "unread"
+      },
+      {
+        "id": "noti-004",
+        "type": "deadline",
+        "title": "1분기 성과 리뷰 자료 제출 마감 D-2",
+        "time": "09:00",
+        "status": "warning"
+      },
+      {
+        "id": "noti-005",
+        "type": "calendar",
+        "title": "내일 일정: AI Agent 테스트 결과 리뷰 회의 (10:00)",
+        "time": "18:00",
+        "status": "reminder"
+      }
+    ]
+  },
+  "today": {
+    "date": "2026-03-19",
+    "summary": "AI Agent 2차 테스트 결과 리뷰 회의가 오전 10시에 예정되어 있습니다. 3차 테스트 시나리오 작성과 경영진 보고 자료 ROI 분석 추가 작업이 필요합니다.",
+    "schedule": [
+      {
+        "id": "sched-001",
+        "time": "09:00 ~ 09:30",
+        "title": "데일리 스크럼 (AI Agent TF)",
+        "location": "화상회의",
+        "type": "recurring",
+        "priority": "medium"
+      },
+      {
+        "id": "sched-002",
+        "time": "10:00 ~ 11:30",
+        "title": "AI Agent 2차 테스트 결과 리뷰 회의",
+        "location": "5층 대회의실",
+        "type": "important",
+        "priority": "high",
+        "notes": "전일 최영호 팀장 공지. 테스트 결과 리포트 및 이슈 목록 준비 필요."
+      },
+      {
+        "id": "sched-003",
+        "time": "13:30 ~ 14:00",
+        "title": "보안팀 중간 리뷰 미팅",
+        "location": "화상회의 (Teams)",
+        "type": "meeting",
+        "priority": "high",
+        "notes": "외부 API 연동 보안 검토 진행 상황 확인."
+      },
+      {
+        "id": "sched-004",
+        "time": "15:00 ~ 16:00",
+        "title": "RPA 고도화 — 예외처리 설계 워크숍",
+        "location": "3층 회의실 B",
+        "type": "workshop",
+        "priority": "medium",
+        "notes": "한미영 담당자와 예외처리 로직 공동 검토."
+      }
+    ],
+    "pendingTasks": [
+      {
+        "id": "task-001",
+        "title": "3차 테스트 시나리오 작성 및 공유",
+        "source": "AI Agent 파일럿 주간 회의 (3/18)",
+        "deadline": "2026-03-21",
+        "priority": "high",
+        "status": "in_progress",
+        "progress": 30
+      },
+      {
+        "id": "task-002",
+        "title": "경영진 보고서 ROI 분석 자료 추가",
+        "source": "최영호 팀장 DM (3/18)",
+        "deadline": "2026-03-20",
+        "priority": "high",
+        "status": "not_started",
+        "progress": 0
+      },
+      {
+        "id": "task-003",
+        "title": "송하은 기획팀 보고 자료 기술 스택 페이지 검토",
+        "source": "송하은 DM (3/18)",
+        "deadline": "2026-03-19",
+        "priority": "medium",
+        "status": "not_started",
+        "progress": 0
+      },
+      {
+        "id": "task-004",
+        "title": "1분기 성과 리뷰 자료 준비",
+        "source": "디지털혁신부 공지 (3/18)",
+        "deadline": "2026-03-20",
+        "priority": "high",
+        "status": "in_progress",
+        "progress": 50
+      },
+      {
+        "id": "task-005",
+        "title": "RPA 여신심사 프로세스 설계안 예외처리 코멘트 정리",
+        "source": "RPA 고도화 채팅방 (3/18)",
+        "deadline": "2026-03-19",
+        "priority": "medium",
+        "status": "not_started",
+        "progress": 0
+      }
+    ],
+    "keyReminders": [
+      "AI Agent 2차 테스트 리뷰 회의 참석 (10:00) — 테스트 리포트 사전 검토 필수",
+      "송하은 DM 미답변 — 보고 자료 기술 스택 검토 회신 필요",
+      "보안팀 데이터 암호화 방식 변경 관련 대응 방안 검토",
+      "금요일(3/20) 1분기 성과 리뷰 미팅 대비 자료 마감",
+      "경영진 보고서 ROI 분석 추가 (팀장 요청, 금요일 전 완료)"
+    ]
+  },
+  "insights": {
+    "workloadIndex": 78,
+    "meetingHours": 3.5,
+    "pendingResponses": 1,
+    "upcomingDeadlines": 3,
+    "blockers": [
+      {
+        "title": "보안팀 검토 대기",
+        "description": "AI Agent 외부 API 연동 보안 검토 완료 대기 중 (예상: 3/21)",
+        "impact": "3차 테스트 범위에 영향"
+      }
+    ],
+    "suggestions": [
+      "오전 회의 전 2차 테스트 리포트를 사전 검토하세요.",
+      "송하은 담당자 DM에 미답변 상태입니다. 오전 중 회신을 권장합니다.",
+      "금요일 마감 건이 3건으로, 오늘과 내일 집중 처리가 필요합니다.",
+      "보안팀 암호화 방식 변경 건은 오후 미팅에서 구체적 일정을 확인하세요."
+    ]
+  }
+}
