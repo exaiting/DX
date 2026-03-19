@@ -1,0 +1,264 @@
+{
+  "lastUpdated": "2026-03-19T09:00:00Z",
+  "system": {
+    "name": "AI 의사결정 지원 시스템",
+    "version": "1.0.0",
+    "description": "데이터 기반 분석, 시나리오 비교, 리스크 평가를 통한 조직 의사결정 지원"
+  },
+  "kpis": [
+    {
+      "id": "revenue",
+      "label": "매출 성장률",
+      "value": 12.5,
+      "unit": "%",
+      "trend": "up",
+      "previous": 8.3,
+      "target": 15.0,
+      "history": [5.2, 6.1, 7.8, 8.3, 10.1, 12.5]
+    },
+    {
+      "id": "cost",
+      "label": "운영 비용 절감",
+      "value": 23.4,
+      "unit": "%",
+      "trend": "up",
+      "previous": 18.7,
+      "target": 30.0,
+      "history": [8.5, 12.3, 15.1, 18.7, 21.0, 23.4]
+    },
+    {
+      "id": "satisfaction",
+      "label": "고객 만족도",
+      "value": 4.6,
+      "unit": "/5.0",
+      "trend": "up",
+      "previous": 4.2,
+      "target": 4.8,
+      "history": [3.8, 4.0, 4.1, 4.2, 4.4, 4.6]
+    },
+    {
+      "id": "risk-index",
+      "label": "리스크 지수",
+      "value": 32,
+      "unit": "점",
+      "trend": "down",
+      "previous": 45,
+      "target": 25,
+      "history": [62, 55, 48, 45, 38, 32]
+    },
+    {
+      "id": "ai-accuracy",
+      "label": "AI 예측 정확도",
+      "value": 94.2,
+      "unit": "%",
+      "trend": "up",
+      "previous": 91.5,
+      "target": 96.0,
+      "history": [85.3, 88.1, 89.7, 91.5, 93.0, 94.2]
+    },
+    {
+      "id": "decision-speed",
+      "label": "의사결정 속도",
+      "value": 2.3,
+      "unit": "시간",
+      "trend": "down",
+      "previous": 4.8,
+      "target": 1.5,
+      "history": [12.5, 8.2, 6.1, 4.8, 3.5, 2.3]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scenario-a",
+      "name": "AI 전면 도입 (공격적 전략)",
+      "description": "전 부서에 AI 시스템을 동시 도입하고 기존 프로세스를 전면 재설계",
+      "investment": 150,
+      "investmentUnit": "억원",
+      "timeline": "12개월",
+      "metrics": {
+        "expectedROI": 280,
+        "costReduction": 45,
+        "revenueGrowth": 25,
+        "riskLevel": 78,
+        "employeeSatisfaction": 55,
+        "implementationSuccess": 60,
+        "timeToValue": 18
+      },
+      "pros": [
+        "최대 비용 절감 효과",
+        "시장 선점 기회",
+        "통합 시스템 구축 가능",
+        "장기적 경쟁 우위 확보"
+      ],
+      "cons": [
+        "높은 초기 투자 비용",
+        "조직 변화 저항 가능성",
+        "기술적 실패 리스크",
+        "인력 재배치 이슈"
+      ],
+      "milestones": [
+        {"month": 3, "label": "인프라 구축 완료"},
+        {"month": 6, "label": "파일럿 부서 적용"},
+        {"month": 9, "label": "전사 확대"},
+        {"month": 12, "label": "최적화 및 안정화"}
+      ]
+    },
+    {
+      "id": "scenario-b",
+      "name": "단계적 도입 (균형 전략)",
+      "description": "핵심 부서부터 단계적으로 도입하며 성과 검증 후 확대",
+      "investment": 80,
+      "investmentUnit": "억원",
+      "timeline": "24개월",
+      "metrics": {
+        "expectedROI": 220,
+        "costReduction": 32,
+        "revenueGrowth": 18,
+        "riskLevel": 42,
+        "employeeSatisfaction": 75,
+        "implementationSuccess": 82,
+        "timeToValue": 10
+      },
+      "pros": [
+        "리스크 분산 가능",
+        "학습 기반 개선 가능",
+        "직원 적응 시간 확보",
+        "예산 유연성 확보"
+      ],
+      "cons": [
+        "경쟁사 대비 느린 전환",
+        "부서 간 시스템 불일치",
+        "중간 단계 비효율 존재",
+        "ROI 실현 지연"
+      ],
+      "milestones": [
+        {"month": 3, "label": "1단계 파일럿 시작"},
+        {"month": 9, "label": "1단계 성과 검증"},
+        {"month": 15, "label": "2단계 확대 적용"},
+        {"month": 24, "label": "전사 도입 완료"}
+      ]
+    },
+    {
+      "id": "scenario-c",
+      "name": "선택적 도입 (보수적 전략)",
+      "description": "ROI가 명확한 특정 업무에만 선별적으로 AI 적용",
+      "investment": 35,
+      "investmentUnit": "억원",
+      "timeline": "36개월",
+      "metrics": {
+        "expectedROI": 180,
+        "costReduction": 18,
+        "revenueGrowth": 10,
+        "riskLevel": 22,
+        "employeeSatisfaction": 85,
+        "implementationSuccess": 92,
+        "timeToValue": 6
+      },
+      "pros": [
+        "최소 리스크",
+        "빠른 ROI 실현",
+        "높은 성공률",
+        "조직 안정성 유지"
+      ],
+      "cons": [
+        "제한적 혁신 효과",
+        "디지털 전환 속도 지연",
+        "부분 최적화 한계",
+        "시장 경쟁력 약화 우려"
+      ],
+      "milestones": [
+        {"month": 6, "label": "대상 업무 선정 완료"},
+        {"month": 12, "label": "1차 도입 완료"},
+        {"month": 24, "label": "추가 업무 확대"},
+        {"month": 36, "label": "성과 평가 및 전략 재수립"}
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "id": "r1",
+      "category": "기술",
+      "name": "AI 모델 성능 저하",
+      "description": "데이터 품질 문제 또는 환경 변화로 인한 모델 정확도 하락",
+      "probability": 35,
+      "impact": 80,
+      "mitigation": "지속적 모니터링, A/B 테스트, 모델 재학습 파이프라인 구축",
+      "status": "모니터링 중"
+    },
+    {
+      "id": "r2",
+      "category": "보안",
+      "name": "데이터 유출 및 프라이버시 침해",
+      "description": "고객 금융 데이터 및 개인정보 유출 가능성",
+      "probability": 15,
+      "impact": 95,
+      "mitigation": "암호화, 접근 제어, DLP 시스템, 정기 보안 감사",
+      "status": "대응 계획 수립"
+    },
+    {
+      "id": "r3",
+      "category": "규제",
+      "name": "AI 규제 강화",
+      "description": "금융 AI 관련 신규 규제 도입으로 인한 시스템 수정 필요",
+      "probability": 60,
+      "impact": 65,
+      "mitigation": "규제 동향 모니터링, 유연한 아키텍처 설계, 법무팀 연계",
+      "status": "모니터링 중"
+    },
+    {
+      "id": "r4",
+      "category": "운영",
+      "name": "조직 변화 저항",
+      "description": "AI 도입에 대한 내부 저항 및 채택률 저하",
+      "probability": 55,
+      "impact": 50,
+      "mitigation": "변화관리 프로그램, 교육 훈련, 성공사례 공유, 인센티브 설계",
+      "status": "진행 중"
+    },
+    {
+      "id": "r5",
+      "category": "기술",
+      "name": "시스템 통합 실패",
+      "description": "레거시 시스템과 AI 플랫폼 간 통합 과정에서의 기술적 문제",
+      "probability": 40,
+      "impact": 70,
+      "mitigation": "API 기반 마이크로서비스 아키텍처, 단계적 마이그레이션",
+      "status": "계획 수립"
+    },
+    {
+      "id": "r6",
+      "category": "재무",
+      "name": "투자 대비 수익 미달",
+      "description": "AI 투자 비용 대비 기대 수익을 달성하지 못할 가능성",
+      "probability": 30,
+      "impact": 60,
+      "mitigation": "단계별 ROI 측정, 파일럿 테스트, 벤치마크 설정",
+      "status": "모니터링 중"
+    },
+    {
+      "id": "r7",
+      "category": "보안",
+      "name": "적대적 공격 (Adversarial Attack)",
+      "description": "AI 모델을 대상으로 한 의도적 조작 및 공격 시도",
+      "probability": 25,
+      "impact": 85,
+      "mitigation": "모델 강건성 테스트, 입력 검증, 이상 탐지 레이어 추가",
+      "status": "대응 계획 수립"
+    },
+    {
+      "id": "r8",
+      "category": "운영",
+      "name": "핵심 인력 이탈",
+      "description": "AI 전문 인력의 이직으로 인한 프로젝트 지연 및 지식 손실",
+      "probability": 45,
+      "impact": 55,
+      "mitigation": "지식 문서화, 크로스 트레이닝, 경쟁력 있는 보상 체계",
+      "status": "진행 중"
+    }
+  ],
+  "dataFlowModel": {
+    "sources": ["ERP 시스템", "CRM 데이터", "금융 거래 DB", "외부 시장 데이터", "고객 행동 로그", "규제 정보"],
+    "processing": ["데이터 수집 및 정제", "특성 엔지니어링", "모델 학습/추론", "시나리오 시뮬레이션", "리스크 평가"],
+    "outputs": ["인사이트 대시보드", "시나리오 비교 보고서", "리스크 히트맵", "의사결정 추천", "실시간 알림"]
+  }
+}
