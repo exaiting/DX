@@ -1,0 +1,12 @@
+{
+  "name": "financial-ai-dx",
+  "version": "1.0.0",
+  "description": "금융기관 AI & 업무자동화 - 적용 기술 및 사례 웹페이지",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -c-1 -o"
+  },
+  "keywords": ["finance", "ai", "automation", "dx"],
+  "license": "MIT",
+  "private": true
+}
